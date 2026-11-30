@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Focus Timer</h1>
+    <p id="modeLabel" class="mode">Mode: Fokus</p>
+
+    <div id="timeDisplay" class="time">25:00</div>
+
+    <div class="modes">
+      <button type="button" id="focusModeBtn" class="active">Fokus (25m)</button>
+      <button type="button" id="breakModeBtn">Istirahat (5m)</button>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="startBtn" class="primary">Start</button>
+      <button type="button" id="pauseBtn">Pause</button>
+      <button type="button" id="resetBtn">Reset</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
